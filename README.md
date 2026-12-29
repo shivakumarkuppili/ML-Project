@@ -1,4 +1,38 @@
-## ML Project 
+# End-to-End Machine Learning Project
 
-<img width="313" height="322" alt="image" src="https://github.com/user-attachments/assets/ca22543c-4a9d-480b-9ed3-0f6d8615f00a" />
-<img width="2112" height="5036" alt="image" src="https://github.com/user-attachments/assets/a1a069d2-f1a3-43e2-abd0-d4c130992ec2" />
+## Project Overview
+
+A modular machine learning application designed
+to handle the complete ML lifecycle, from data
+ingestion and preprocessing to model training
+and prediction.
+
+## System Architecture
+<img width="1316" height="6538" alt="image" src="https://github.com/user-attachments/assets/05f7fe4e-b64d-434a-9ecc-e2991c41040a" />
+
+
+
+## Project Structure
+
+src/
+├── components/
+│   ├── data_ingestion.py
+│   ├── data_transformation.py
+│   └── model_trainer.py
+│
+├── pipeline/
+│   ├── train_pipeline.py
+│   └── predict_pipeline.py
+│
+├── exception.py
+├── logger.py
+└── utils.py
+
+## Key Features
+
+- Modular ML architecture
+- Separate training and prediction pipelines
+- Reusable preprocessing components
+- Centralized logging
+- Custom exception handling
+- Model artifact management
