@@ -14,19 +14,8 @@ and prediction.
 
 ## Project Structure
 
-src/
-├── components/
-│   ├── data_ingestion.py
-│   ├── data_transformation.py
-│   └── model_trainer.py
-│
-├── pipeline/
-│   ├── train_pipeline.py
-│   └── predict_pipeline.py
-│
-├── exception.py
-├── logger.py
-└── utils.py
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/a835ad3e-753f-4d1b-a8d5-d899d8627540" />
+
 
 ## Key Features
 
